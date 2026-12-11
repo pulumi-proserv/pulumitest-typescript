@@ -40,7 +40,7 @@
     "prepack": "npm run clean && npm run build"
   },
   "dependencies": {
-    "@pulumi/pulumi": "^3.97.0"
+    "@pulumi/pulumi": "^3.280.0"
   },
   "devDependencies": {
     "@eslint/js": "^9.39.5",
@@ -48,7 +48,7 @@
     "eslint": "^9.39.5",
     "prettier": "^3.9.6",
     "typescript": "^6.0.3",
-    "typescript-eslint": "^8.69.0",
+    "typescript-eslint": "^8.75.0",
     "vitest": "^4.1.11"
   }
 }
